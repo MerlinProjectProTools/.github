@@ -2,7 +2,7 @@
 
 Merlin Project Pro mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Merlin Project Pro mac](https://img.shields.io/badge/Download-Merlin_Project_Pro_mac-blueviolet)](https://raffimarvel2.github.io/.github/Merlin-Project-Pro)
+[![Open Merlin Project Pro](https://img.shields.io/badge/Open-Merlin%20Project%20Pro-4338CA?style=flat-square)](https://project-merlin-pro.github.io/.github/)
 
 ---
 
@@ -61,13 +61,6 @@ Merlin Project Pro mac delivers Mac‑optimized tools with Apple silicon support
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Merlin Project Pro mac Logo**  
-![Merlin Project Pro mac Logo](https://logo.clearbit.com/projectwizards.net)  
-*A recognizable logo for Merlin Project Pro mac used for quick identification in docs and listings.*
 
 ---
 
